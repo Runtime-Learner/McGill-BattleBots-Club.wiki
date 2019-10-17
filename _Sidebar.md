@@ -1,1 +1,1 @@
-Testing sidebars and their uses
+[Electronics Curriculum](https://github.com/Runtime-Learner/McGill-BattleBots-Club/wiki/Electronics-curriculum)
