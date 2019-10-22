@@ -51,3 +51,33 @@ Most people who will attend the workshops will be beginners, but some will alrea
 6. Using Arduino: Communication. use NRF24 to control LED
 7. Motos and motor shields
 8. Final workshop: end of bot build
+
+
+## 1. Intro. What is our process. Arduino -> why. Sensors and motors
+Welcome to the BattleBots Club Workshops! My name is Matthias Arabian, the VP Electronics of the MBC. Today's workshop will be an overview of what we will be learning throughout the semester. <br/>
+We aim to give you all the tools you need to create your own robots.  <br/>
+### What is our process?
+Use microcontrollers, such as the Arduino, to program machines with predictable behavior. <br/>
+In other words, we will attempt to teach you how to create reliable and functional mechatronics.  <br/>
+Most of our circuits will be quite simple, and can be created with hardwired electrical circuits.  <br/>
+We will not focus on that because:
+- It requires circuit analysis, which is an advanced skill. We aim to be accessible to any student interested in robotics
+- It is impractical for prototyping.
+- It is difficult to maintain and improve such a circuit.
+
+Instead, we will be teaching you how to use microcontrollers (specifically Arduinos) to emulate such circuits with software.
+- allows for quick prototyping
+- easy to share code with others
+- lots of online resources. Easy to get started
+- easier to learn programming than circuit analysis
+- more scalable approach (easier to improve/change behavior without breaking everything)
+
+
+
+## 2. Using Arduino: Electronic components. Resistors, capacitors, diodes, inductors
+## 3. Using Arduino: Intro to Arduino. Control one LED. LED matrix. Working with registers and large LED matrices
+## 4. Using Arduino: Buttons. Event based programming. Interrupts -> when and why to use them?
+## 5. Using Arduino: Button matrix. Resistors and analog inputs
+## 6. Using Arduino: Communication. use NRF24 to control LED
+## 7. Motos and motor shields
+## 8. Final workshop: end of bot build
