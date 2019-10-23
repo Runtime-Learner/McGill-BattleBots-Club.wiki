@@ -72,9 +72,43 @@ Instead, we will be teaching you how to use microcontrollers (specifically Ardui
 - easier to learn programming than circuit analysis
 - more scalable approach (easier to improve/change behavior without breaking everything)
 
+### Sensors and Motors
+Sensors are used to gather information about the environment. It is similar to a Getter function in object oriented programming.
 
+All other peripherals are used to affect the environment.
+- Motors lead to a change in position/speed/acceleration -> movement
+- Transmitters lead to a broadcasting of information -> data transmission
+- LEDs create visual cues 
+- speakers broadcast sound
+- etc...
 
 ## 2. Using Arduino: Electronic components. Resistors, capacitors, diodes, inductors
+- Resistors, behavior, series and parallel combinations
+- Capacitors, behavior, series and parallel combinations
+- Inductors, behavior, series and parallel combinations
+- Diodes, behavior, series and parallel combinations
+- Combination of components?
+
+###  Voltage, current, buck converters, etc...
+- basics of electrical circuits
+- V and I
+- Ohms law
+- Kirchhoff's laws
+#### Power sources
+- buck converters
+
+### Reading datasheets to know the operating voltages, current draw, etc...
+- Voltage drop
+- Operating voltage
+- Current draw
+- Max current
+- etc...
+
+### Limitations of Arduino pins, what to do to get around them
+- GPIO on Arduino output 5V -> most peripherals work at 3.3V
+- Arduino has max current draw -> cannot drive motors directily
+- Arduino specs in general?
+- etc...
 ## 3. Using Arduino: Intro to Arduino. Control one LED. LED matrix. Working with registers and large LED matrices
 ## 4. Using Arduino: Buttons. Event based programming. Interrupts -> when and why to use them?
 ## 5. Using Arduino: Button matrix. Resistors and analog inputs
