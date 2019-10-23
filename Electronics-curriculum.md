@@ -60,10 +60,27 @@ All other peripherals are used to affect the environment.
 - Arduino specs in general?
 - etc...
 
-###Practice circuit design
+### Practice circuit design
 - We give them a circuit and they try to analyze its behavior
 - We give them a behavior and they try to create a circuit that behaves that way
+
 ## 3. Using Arduino: Intro to Arduino. Control one LED. LED matrix. Working with registers and large LED matrices
+### Intro to Arduino IDE
+#### Proprocessing
+- Downloading drivers to allow arduino to be detected by computer
+- How to select a board
+- How to select a port
+#### Coding
+- Quick C refresher course (variables, preprocessors, control statements (if else, loops))
+- purpose of setup() and loop() functions 
+- How to structure code (general advice) <br/>
+|Include libraries on top|Define constants after libraries|Initialize variables in setup if possible|
+
+####Coding practice
+- Give them info about the LED (operating voltage)
+- wait() function
+- make them code for the LED to blink once every half second
+
 ## 4. Using Arduino: Buttons. Event based programming. Interrupts -> when and why to use them?
 ## 5. Using Arduino: Button matrix. Resistors and analog inputs
 ## 6. Using Arduino: Communication. use NRF24 to control LED
