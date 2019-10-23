@@ -56,9 +56,13 @@ All other peripherals are used to affect the environment.
 
 ### Limitations of Arduino pins, what to do to get around them
 - GPIO on Arduino output 5V -> most peripherals work at 3.3V
-- Arduino has max current draw -> cannot drive motors directily
+- Arduino has max current draw -> cannot drive motors directly
 - Arduino specs in general?
 - etc...
+
+###Practice circuit design
+- We give them a circuit and they try to analyze its behavior
+- We give them a behavior and they try to create a circuit that behaves that way
 ## 3. Using Arduino: Intro to Arduino. Control one LED. LED matrix. Working with registers and large LED matrices
 ## 4. Using Arduino: Buttons. Event based programming. Interrupts -> when and why to use them?
 ## 5. Using Arduino: Button matrix. Resistors and analog inputs
