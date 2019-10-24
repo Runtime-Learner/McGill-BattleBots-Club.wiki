@@ -76,13 +76,18 @@ All other peripherals are used to affect the environment.
 - How to structure code (general advice) <br/>
 |Include libraries on top|Define constants after libraries|Initialize variables in setup if possible|
 
-####Coding practice
+#### Coding practice
 - Give them info about the LED (operating voltage)
 - wait() function
 - make them code for the LED to blink once every half second
 
 ## 4. Using Arduino: Buttons. Event based programming. Interrupts -> when and why to use them?
+
 ## 5. Using Arduino: Button matrix. Resistors and analog inputs
+
 ## 6. Using Arduino: Communication. use NRF24 to control LED
+
 ## 7. Motos and motor shields
+
 ## 8. Final workshop: end of bot build
+### Give general help to students as their work on the construction of their bot.
