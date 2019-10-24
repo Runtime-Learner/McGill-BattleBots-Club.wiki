@@ -80,6 +80,19 @@ All other peripherals are used to affect the environment.
 - Give them info about the LED (operating voltage)
 - wait() function
 - make them code for the LED to blink once every half second
+- Make them write code to control 2 LEDs
+- // 3 LEDs
+- Remark that this is an inefficient way to control LEDs -> need n pins to control n LEDs
+- **How can we control more LEDs than the number of pins on our Arduino?**
+- **ALSO ARDUINO HAS MAX CURRENT DRAW**
+
+### Shift registers and LED matrices
+- Shift registers are very useful when you want to control many things with a small number of control pins (like on small microcontrollers like the Arduino)
+
+#### What is a shift register
+- How it works
+- The 4 main different kinds: PIPO, PISO, SIPO, SISO
+We will be using a SIPO shift register to control a matrix of LEDs
 
 ## 4. Using Arduino: Buttons. Event based programming. Interrupts -> when and why to use them?
 
