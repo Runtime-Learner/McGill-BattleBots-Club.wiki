@@ -11,7 +11,7 @@ Use microcontrollers, such as the Arduino, to program machines with predictable 
 In other words, we will attempt to teach you how to create reliable and functional mechatronics.  <br/>
 Most of our circuits will be quite simple, and can be created with hardwired electrical circuits.  <br/>
 We will not focus on that because:
-- It requires circuit analysis, which is an advanced skill. We aim to be accessible to any student interested in robotics
+- It requires advanced circuit analysis, which is an advanced skill. We aim to be accessible to any student interested in robotics
 - It is impractical for prototyping.
 - It is difficult to maintain and improve such a circuit.
 
