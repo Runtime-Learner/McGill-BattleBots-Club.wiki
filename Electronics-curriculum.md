@@ -66,7 +66,7 @@ All other peripherals are used to affect the environment.
 
 ## 3. Using Arduino: Intro to Arduino. Control one LED. LED matrix. Working with registers and large LED matrices
 ### Intro to Arduino IDE
-#### Proprocessing
+#### Preprocessing
 - Downloading drivers to allow arduino to be detected by computer
 - How to select a board
 - How to select a port
@@ -103,4 +103,4 @@ We will be using a SIPO shift register to control a matrix of LEDs
 ## 7. Motos and motor shields
 
 ## 8. Final workshop: end of bot build
-### Give general help to students as their work on the construction of their bot.
+### Give general help to students as they work on the construction of their bot.
