@@ -4,7 +4,7 @@
 Most people who will attend the workshops will be beginners, but some will already have some experience with microcontrollers and robotics. Therefore, we should assume that we need to bring beginners up to level before being able to teach them with the rest of the members.
 
 ## 1. Intro. What is our process. Arduino -> why. Sensors and motors
-Welcome to the BattleBots Club Workshops! My name is Matthias Arabian, the VP Electronics of the MBC. Today's workshop will be an overview of what we will be learning throughout the semester. <br/>
+Welcome to the BattleBots Club Workshops!  Today's workshop will be an overview of what we will be learning throughout the semester. <br/>
 We aim to give you all the tools you need to create your own robots.  <br/>
 ### What is our process?
 Use microcontrollers, such as the Arduino, to program machines with predictable behavior. <br/>
