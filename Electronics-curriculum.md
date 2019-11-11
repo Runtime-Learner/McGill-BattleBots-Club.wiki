@@ -100,7 +100,7 @@ We will be using a SIPO shift register to control a matrix of LEDs
 
 ## 6. Using Arduino: Communication. use NRF24 to control LED
 
-## 7. Motos and motor shields
+## 7. Motors and motor shields
 
 ## 8. Final workshop: end of bot build
 ### Give general help to students as they work on the construction of their bot.
