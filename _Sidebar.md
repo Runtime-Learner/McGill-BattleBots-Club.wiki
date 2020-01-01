@@ -1,1 +1,2 @@
+[Software to Download](https://github.com/Runtime-Learner/McGill-BattleBots-Club/wiki/Downloading-software)
 [Electronics Curriculum](https://github.com/Runtime-Learner/McGill-BattleBots-Club/wiki/Electronics-curriculum)
